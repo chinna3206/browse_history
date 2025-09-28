@@ -1,0 +1,135 @@
+/* Main container */
+.browser-history-container {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+/* Header section */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #3367d6;
+  color: #ffffff;
+}
+
+/* App logo */
+.app-logo {
+  height: 40px;
+}
+
+/* Search bar container */
+.search-container {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  background-color: #ffffff;
+  padding: 5px 10px;
+  border-radius: 8px;
+  width: 250px;
+}
+
+/* Search icon */
+.search-icon {
+  height: 20px;
+  margin-right: 5px;
+}
+
+/* Search input */
+input[type='search'] {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 16px;
+}
+
+/* History list container */
+.history-list-container {
+  padding: 20px;
+}
+
+/* History list */
+.history-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+/* Individual history item */
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+/* Info inside each item */
+.item-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Time */
+.time {
+  color: #64748b;
+  font-size: 14px;
+  width: 70px;
+}
+
+/* Domain logo */
+.logo {
+  height: 30px;
+  width: 30px;
+}
+
+/* Title of the site */
+.title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000000;
+}
+
+/* Domain URL */
+.domain {
+  color: #475569;
+  font-size: 14px;
+}
+
+/* Delete button */
+.delete-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Delete icon */
+.delete-button img {
+  height: 20px;
+  width: 20px;
+}
+
+/* Empty history view */
+.empty-view {
+  text-align: center;
+  color: #64748b;
+  font-size: 18px;
+  margin-top: 50px;
+  font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+  .search-container {
+    width: 180px;
+  }
+  .title {
+    font-size: 14px;
+  }
+  .time {
+    width: 60px;
+    font-size: 12px;
+  }
+}
